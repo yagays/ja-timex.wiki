@@ -11,6 +11,11 @@
 ### Consequences
 - 正規表現パターンを記載する際には、正規化されていない文字列を前提とする
 
+## 日付表現に曜日を含めない
+### Context
+### Decision
+### Consequences
+
 ## Template
 
 ```markdown
