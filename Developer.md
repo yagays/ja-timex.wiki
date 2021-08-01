@@ -1,4 +1,22 @@
 
+## PyPIへのリリース
+### 本番
+```
+$ poetry build
+$ poetry publish
+```
+
+[ja\-timex · PyPI](https://pypi.org/project/ja-timex/)
+
+### テスト
+
+```
+$ poetry build
+$ testpypipoetry publish -r testpypi
+```
+
+[ja\-timex · TestPyPI](https://test.pypi.org/project/ja-timex/)
+
 
 ## ドキュメントの更新
 
