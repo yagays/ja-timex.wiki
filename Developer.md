@@ -12,7 +12,7 @@ $ poetry publish
 
 ```
 $ poetry build
-$ testpypipoetry publish -r testpypi
+$ poetry publish -r testpypi
 ```
 
 [ja\-timex · TestPyPI](https://test.pypi.org/project/ja-timex/)
